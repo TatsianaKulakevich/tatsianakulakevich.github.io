@@ -187,6 +187,7 @@ Conference Participation
 Grants and Awards
 ======
 * 2027 — Senior Fellow and Electoral Management Resiliency Fellow, Electoral Integrity Project. Named research fellowship supported by the Social Sciences and Humanities Research Council of Canada (SSHRC). Selected as one of 10 fellows from over 350 applicants (overall acceptance rate below 3%).
+* Research One grant, University of South Florida, to promote research-related activities and events, Spring 2027
 * Fulbright U.S. Scholar Award (Centre of East European Studies, University of Warsaw), fall 2025-spring 2026
 * Research One grant, University of South Florida, to promote research-related activities and events, Fall 2025
 * Certificate of High-Impact Practices (HIPs) Excellence in mentoring and supporting undergraduate students, spring 2024
