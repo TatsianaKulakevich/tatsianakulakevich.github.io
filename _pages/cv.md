@@ -28,7 +28,7 @@ Publications
 ======
 <strong>Peer-Reviewed Articles and Book Chapters</strong>
 
-Kulakevich, T. (under review). "Regime-Security Thresholds: Political Prisoners and Authoritarian Bargaining in Belarus." <em>East European Politics and Societies, and Cultures.</em>
+Kulakevich, T. (under review). "Regime-Security Thresholds: Political Prisoners and Authoritarian Bargaining in Belarus." <em>European Politics and Society.</em>
 
 <!--Kulakevich, T. (under review). "Hedging Without Exit: Belarus, Dependency, and Network Coercion." <em>Problems of Post-Communism.</em>-->
 
