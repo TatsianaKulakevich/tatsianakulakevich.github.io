@@ -161,7 +161,7 @@ Teaching
   * <strong>POS 3713</strong>: Empirical Political Analysis
   * <strong>POS 3931</strong>: Intermediate Research Methods
   * <strong>EUS 3000</strong>: Europe
-  * <strong>CPO 3614 4913</strong>: Politics of Eastern Europe
+  * <strong>CPO 3614</strong>: Politics of Eastern Europe
   * <strong>INR 4913</strong>: The War in Ukraine
 
 <strong>Rutgers University</strong>
@@ -174,6 +174,7 @@ Teaching
   
 Conference Participation
 ======
+* Minsk Forum, Berlin, 2026
 * Warsaw East European Annual conference, University of Warsaw, 2024
 * Western Political Science Association Annual Meeting, 2023
 * American Political Science Association Annual Meeting, 2020
